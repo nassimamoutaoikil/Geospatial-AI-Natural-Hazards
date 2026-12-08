@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Research data exclusions
+*.tif
+*.tiff
+*.xlsx
+*.shp
+*.dbf
+*.shx
+*.gpkg
+private_data/
+outputs/
